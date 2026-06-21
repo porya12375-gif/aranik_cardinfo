@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>پرداخت</title>
+
+<style>
+body{
+font-family:tahoma;
+max-width:600px;
+margin:auto;
+padding:20px;
+background:#f5f5f5;
+}
+
+.card{
+background:white;
+padding:20px;
+margin:15px 0;
+border-radius:10px;
+box-shadow:0 0 10px rgba(0,0,0,.1);
+}
+
+button{
+padding:10px 15px;
+cursor:pointer;
+}
+</style>
+</head>
+
+<body>
+
+<h2>شماره کارت های پرداخت</h2>
+
+<div class="card">
+<h3>بانک ملت</h3>
+
+<p id="card1">
+6037991234567890
+</p>
+
+<button onclick="copyCard('card1')">
+کپی شماره کارت
+</button>
+</div>
+
+<div class="card">
+<h3>بانک ملی</h3>
+
+<p id="card2">
+6037999876543210
+</p>
+
+<button onclick="copyCard('card2')">
+کپی شماره کارت
+</button>
+</div>
+
+<script>
+function copyCard(id){
+let text=document.getElementById(id).innerText;
+
+navigator.clipboard.writeText(text);
+
+alert("شماره کارت کپی شد");
+}
+</script>
+
+</body>
+</html>
